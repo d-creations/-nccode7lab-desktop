@@ -14,6 +14,17 @@ module.exports = {
   directories: {
     output: 'dist2/microsoft-store',
   },
+  files: [
+    '**/*',
+    '!dist2/**',
+    '!plugins/**',
+  ],
+  extraResources: [
+    {
+      from: 'plugins',
+      to: 'plugins',
+    },
+  ],
   win: {
     icon: 'node_modules/ncedit7lab/dist/branding/windows-store/app.ico',
     signingHashAlgorithms: ['sha256'],

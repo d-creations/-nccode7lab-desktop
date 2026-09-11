@@ -1,8 +1,15 @@
-appId: com.dcreations.ncedit7
-productName: NC-Edit7
+appId: com.dcreations.ncedit7lab
+productName: NCEdit7lab
 npmRebuild: false
 directories:
   output: dist2/github
+files:
+  - "**/*"
+  - "!dist2/**"
+  - "!plugins/**"
+extraResources:
+  - from: plugins
+    to: plugins
 win:
   icon: build/icon.ico
   target:
